@@ -58,6 +58,74 @@ body {
   letter-spacing: -0.02em;
 }
 
+/* Subpages: a small wordmark that links home. */
+a.wordmark {
+  display: inline-block;
+  font-size: 1.5rem;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+}
+
+a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+main h1,
+main h2 {
+  font-weight: 400;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+main h1 {
+  margin: 0 0 2rem;
+  font-size: clamp(2rem, 6vw, 3rem);
+  letter-spacing: -0.015em;
+}
+
+main h2 {
+  margin: 2.5rem 0 0.75rem;
+  font-size: 1.5rem;
+}
+
+main section:first-child > h2 {
+  margin-top: 0;
+}
+
+main p,
+main ul {
+  margin: 0 0 1rem;
+}
+
+main ul {
+  padding-left: 1.25rem;
+}
+
+main li + li {
+  margin-top: 0.375rem;
+}
+
+main .projects {
+  padding: 0;
+  list-style: none;
+}
+
+/* Everything in a section is indented under its title. */
+main section > :not(h2) {
+  margin-left: 1.5rem;
+}
+
+.updated {
+  color: var(--ink-soft);
+}
+
 main {
   flex: 1;
   max-width: var(--measure);

@@ -28,3 +28,6 @@ There is no build step, linter or test suite.
 - Colors, font stack, gutter, text width and logo size are custom properties on `:root` in `public/styles.css`. Dark mode only redefines the colors, through `prefers-color-scheme`.
 - There is no logo yet. The empty `.logo` div in the header reserves its space on purpose; the logo goes inside it. Until then the name is set as text on two lines: "Making" / "Moon Machines".
 - The favicon is an empty `data:,` placeholder until there is a logo.
+- Each project has its own folder, `public/<project>/index.html`, linked from the "Projects" list on the main page. Links between pages are relative. The header and footer are repeated by hand in every page.
+- Main page sections are `<section>` elements starting with an `<h2>`; the CSS indents everything else in them under the title. New sections should follow this.
+- `public/charsheet/privacy-policy/` is a copy of `docs/privacy_policy.md` in the separate `char_dashboard` repository, with one deliberate difference: here the app is "by Making Moon Machines". Keep that when copying over changes.
