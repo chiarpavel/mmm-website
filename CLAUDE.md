@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Website of Making Moon Machines, to be deployed to makingmoonmachines.com. The hosting provider has not been chosen yet.
+Website of Making Moon Machines, hosted on GitHub Pages at makingmoonmachines.com. Every push to `main` deploys `public/` through `.github/workflows/deploy.yml`. The custom domain is set in the repository's Pages settings, so no `CNAME` file is needed.
 
 ## Commands
 
